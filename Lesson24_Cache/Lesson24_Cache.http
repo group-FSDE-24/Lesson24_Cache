@@ -1,0 +1,6 @@
+@Lesson24_Cache_HostAddress = http://localhost:5217
+
+GET {{Lesson24_Cache_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
